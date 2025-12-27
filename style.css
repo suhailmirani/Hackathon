@@ -1,0 +1,64 @@
+body {
+    background: #e0eafc; 
+    background: linear-gradient(to right, #cfdef3, #e0eafc);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.card-ui {
+    background: rgb(255, 255, 255);
+    padding: 30px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.actions button {
+    width: 100%;
+    padding: 12px;
+    margin: 5px 0;
+    border: none;
+    background: #f1f1f1;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.actions button:hover { background: #e8e8e8; }
+
+#final_btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #34495e;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.red-text {
+    color: #e74c3c;
+    font-size: 13px;
+    min-height: 18px;
+}
+
+#stats_text p {
+    margin: 8px 0;
+    font-size: 15px;
+    color: #2c3e50;
+    text-align: left;
+}

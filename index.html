@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Voting System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card-ui">
+        <h2>Online Voting Machine</h2>
+
+        <div class="user-inputs">
+            <input type="text" id="cnic_box" placeholder="CNIC Number">
+            <input type="number" id="age_box" placeholder="Age">
+        </div>
+
+        <div class="actions">
+            <button onclick="addVote('A')">Vote Party A</button>
+            <button onclick="addVote('B')">Vote Party B</button>
+            <button onclick="addVote('C')">Vote Party C</button>
+        </div>
+
+        <p id="error_out" class="red-text"></p>
+
+        <button id="final_btn" onclick="showResults()">Show Final Result</button>
+
+        <div id="result_area" style="display: none; margin-top: 15px;">
+            <hr>
+            <div id="stats_text"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
